@@ -18,7 +18,7 @@
 
 ## 🚀 About Me
 
-Hi! I'm **Muhammad Tariq**, a software engineering, MERN Stack Developer, and UI Designer passionate about building modern, responsive, and user-friendly digital experiences.
+Hi! I'm **Muhammad Tariq**, a Software Engineering, MERN Stack Developer, and UI Designer passionate about building modern, responsive, and user-friendly digital experiences.
 
 I enjoy combining creative design with technical problem-solving to develop web applications that look great, perform efficiently, and provide meaningful solutions to real-world problems.
 
